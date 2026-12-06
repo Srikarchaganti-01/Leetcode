@@ -167,6 +167,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0002-add-two-numbers](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Medium/0002-add-two-numbers/) | Medium |
 | [0009-palindrome-number](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0009-palindrome-number/) | Easy |
 | [0048-rotate-image](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Medium/0048-rotate-image/) | Medium |
+| [0050-powx-n](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Medium/0050-powx-n/) | Medium |
 | [0441-arranging-coins](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0441-arranging-coins/) | Easy |
 | [0509-fibonacci-number](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0728-self-dividing-numbers/) | Easy |
@@ -323,6 +324,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0002-add-two-numbers](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Medium/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0021-merge-two-sorted-lists/) | Easy |
 | [0024-swap-nodes-in-pairs](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Medium/0024-swap-nodes-in-pairs/) | Medium |
+| [0050-powx-n](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Medium/0050-powx-n/) | Medium |
 | [0203-remove-linked-list-elements](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0234-palindrome-linked-list/) | Easy |
