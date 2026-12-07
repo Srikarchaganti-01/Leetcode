@@ -168,6 +168,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0009-palindrome-number](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0009-palindrome-number/) | Easy |
 | [0048-rotate-image](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Medium/0048-rotate-image/) | Medium |
 | [0050-powx-n](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Medium/0050-powx-n/) | Medium |
+| [0231-power-of-two](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0231-power-of-two/) | Easy |
 | [0441-arranging-coins](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0441-arranging-coins/) | Easy |
 | [0509-fibonacci-number](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0728-self-dividing-numbers/) | Easy |
@@ -327,6 +328,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0050-powx-n](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Medium/0050-powx-n/) | Medium |
 | [0203-remove-linked-list-elements](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0206-reverse-linked-list/) | Easy |
+| [0231-power-of-two](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0231-power-of-two/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0234-palindrome-linked-list/) | Easy |
 | [0509-fibonacci-number](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
 | [2487-remove-nodes-from-linked-list](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Medium/2487-remove-nodes-from-linked-list/) | Medium |
@@ -371,6 +373,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0191-number-of-1-bits](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0191-number-of-1-bits/) | Easy |
+| [0231-power-of-two](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0231-power-of-two/) | Easy |
 | [1018-binary-prefix-divisible-by-5](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/1018-binary-prefix-divisible-by-5/) | Easy |
 | [1763-longest-nice-substring](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/1763-longest-nice-substring/) | Easy |
 | [3827-count-monobit-integers](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/3827-count-monobit-integers/) | Easy |
