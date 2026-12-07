@@ -1,6 +1,12 @@
 class Solution {
 public:
     int findComplement(int num) {
-        return (((unsigned)1 << (32 - __builtin_clz(num))) - 1) ^ num;
+        int mask = 0;
+        int temp = num;
+        while(temp!=0){
+            mask = (mask<<1)|1;
+            temp>>=1;
+        }
+        return num^mask;
     }
 };
