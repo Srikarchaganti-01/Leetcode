@@ -1,12 +1,14 @@
 class Solution {
 public:
     int reverseBits(int n) {
-        string s = bitset<32>(n).to_string();
-        string str = "";
-        for(int i=s.size()-1;i>=0;i--){
-            str = str + s[i];
+        int ans = 0;
+
+        for(int i = 0; i < 32; i++) {
+            ans = ans << 1;
+            ans = ans | (n & 1);
+            n = n >> 1;
         }
-        int num = bitset<32>(str).to_ulong();
-        return num;
+
+        return ans;
     }
 };
