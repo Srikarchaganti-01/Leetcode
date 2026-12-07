@@ -5,7 +5,7 @@ public:
         int temp = num;
         while(temp!=0){
             mask = (mask<<1)|1;
-            temp>>=1;
+            temp = temp>>1;
         }
         return num^mask;
     }
