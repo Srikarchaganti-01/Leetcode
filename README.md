@@ -394,6 +394,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0342-power-of-four](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0342-power-of-four/) | Easy |
 | [0389-find-the-difference](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0389-find-the-difference/) | Easy |
 | [0461-hamming-distance](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0461-hamming-distance/) | Easy |
+| [0476-number-complement](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0476-number-complement/) | Easy |
 | [1018-binary-prefix-divisible-by-5](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/1018-binary-prefix-divisible-by-5/) | Easy |
 | [1763-longest-nice-substring](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/1763-longest-nice-substring/) | Easy |
 | [3827-count-monobit-integers](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/3827-count-monobit-integers/) | Easy |
