@@ -4,10 +4,9 @@ public:
         int ans = 0;
         for(int i=0;i<s.size();i++){
             ans = ans ^ s[i];
-        }
-        for(int i=0;i<t.size();i++){
             ans = ans ^ t[i];
         }
+        ans = ans ^ t[t.size()-1];
         return ans;
     }
 };
