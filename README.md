@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0455-assign-cookies](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0455-assign-cookies/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/Srikarchaganti-01/Leetcode/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0682-baseball-game](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0682-baseball-game/) | Easy |
+| [0860-lemonade-change](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0860-lemonade-change/) | Easy |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0961-n-repeated-element-in-size-2n-array/) | Easy |
 | [1018-binary-prefix-divisible-by-5](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/1018-binary-prefix-divisible-by-5/) | Easy |
 | [1288-remove-covered-intervals](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Medium/1288-remove-covered-intervals/) | Medium |
@@ -244,6 +245,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0055-jump-game](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Medium/0055-jump-game/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/Srikarchaganti-01/Leetcode/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0455-assign-cookies](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0455-assign-cookies/) | Easy |
+| [0860-lemonade-change](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Easy/0860-lemonade-change/) | Easy |
 | [1833-maximum-ice-cream-bars](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Medium/1833-maximum-ice-cream-bars/) | Medium |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/Srikarchaganti-01/Leetcode/tree/main/LeetCode/Medium/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
 | [1903-largest-odd-number-in-string](https://github.com/Srikarchaganti-01/Leetcode/tree/main/1903-largest-odd-number-in-string/) | Easy |
